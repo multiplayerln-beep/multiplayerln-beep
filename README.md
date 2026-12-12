@@ -23,7 +23,7 @@ Kelas : Mobile Practicum E |
 | 🎯 | **UTS** | **Steam Deals Tracker App** | Selesai | [🎮 Lihat Proyek UTS](https://github.com/multiplayerln-beep/Mobile-Programming-Practicum-E/tree/main/uts_steam_diskon) |
 | 12 | **Modul 12** | Akses Lokasi dengan GPS di Flutter | Selesai | [📂 Lihat Modul 12](https://github.com/multiplayerln-beep/Mobile-Programming-Practicum-E/tree/main/modul_12) |
 | 13 | **Modul 13** | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | Selesai | [📂 Lihat Modul 13](https://github.com/multiplayerln-beep/Mobile-Programming-Practicum-E/tree/main/modul_13) |
-| 🏆 | **UAS** | **Project Akhir Pemrograman Mobile** | *Belum Ada* | 🔒 |
+| 🏆 | **UAS** | **Project Akhir Pemrograman Mobile** | Selesai | [🎮 Lihat Proyek UAS]([https://github.com/multiplayerln-beep/Mobile-Programming-Practicum-E/tree/main/uts_steam_diskon](https://github.com/multiplayerln-beep/Steam-Deals-Tracker/tree/main) |
 <!--
 **multiplayerln-beep/multiplayerln-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
